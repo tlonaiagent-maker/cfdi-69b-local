@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tlonaiagent-maker.github.io/cfdi-69b-local/sitemap.xml

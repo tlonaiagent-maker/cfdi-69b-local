@@ -1,0 +1,8 @@
+# cfdi-69b-local
+
+> Herramienta 100% offline para Mexico que convierte XML CFDI 3.3 y 4.0 a Excel (.xlsx de 5 hojas) y audita RFCs contra el listado oficial SAT Art. 69-B (EFOS) sin subir archivos a la nube.
+
+- URL demo gratuita (hasta 25 XMLs por lote): https://tlonaiagent-maker.github.io/cfdi-69b-local/
+- Privacidad: cero llamadas de red, cero CDNs externos, ejecucion 100% local en Windows, macOS y Linux.
+- Salidas: Excel .xlsx (Resumen_Fiscal, CFDIs_Detalle, Conceptos, Pagos_REP, Alertas_69B_EFOS) y Papel de Trabajo 69-B imprimible en PDF.
+- Edicion Pro Offline (sin limite de XMLs ni RFCs, archivo HTML local + CLI): MXN 349 pago unico (IVA incluido). Contacto: tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
