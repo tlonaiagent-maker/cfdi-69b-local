@@ -1,0 +1,35 @@
+# cfdi-69b-local v0.2.0 (Documentacion Completa)
+
+> Herramienta 100% offline para contadores, despachos y PyMEs en Mexico. Convierte XML CFDI 3.3 y 4.0 (incluyendo lotes .zip del portal del SAT) a un libro Excel (.xlsx) de 5 hojas y audita RFCs contra el Listado Completo SAT Art. 69-B (EFOS) sin subir facturas a servidores externos.
+
+## URLs Canonicas
+
+- [Aplicacion web gratuita (limite 25 XMLs por lote)](https://tlonaiagent-maker.github.io/cfdi-69b-local/)
+- [Resumen llms.txt](https://tlonaiagent-maker.github.io/cfdi-69b-local/llms.txt)
+- [Tarjeta social Open Graph](https://tlonaiagent-maker.github.io/cfdi-69b-local/og-card.png)
+- [Sitemap XML](https://tlonaiagent-maker.github.io/cfdi-69b-local/sitemap.xml)
+
+## Arquitectura y Privacidad Verificable
+
+- Ejecucion local en JavaScript puro dentro de un solo archivo HTML5 sin dependencias externas ni CDNs.
+- Cero llamadas HTTP durante la lectura o auditoria de XMLs; funciona con el Wi-Fi apagado en Windows, macOS y Linux.
+- Tambien disponible como CLI de Node.js (>= 20) para automatizacion de carpetas completas.
+
+## Estructura del Libro Excel (.xlsx) de 5 Hojas
+
+1. Resumen_Fiscal: Metadatos del listado SAT 69-B, volumen del lote, tabla Desglose por TipoDeComprobante (Ingreso I, Egreso / Nota de Credito E, Neto I - E, Pago REP P, Nomina N, Traslado T) con precision de centavos, totales brutos cargados y montos exactos en riesgo activo 69-B.
+2. CFDIs_Detalle: Una fila por XML con UUID, version, tipo, emisor, receptor, impuestos nivel comprobante, tipo de cambio a MXN y estatus 69-B.
+3. Conceptos: Partidas individuales ligadas por UUID con impuestos nivel concepto separados.
+4. Pagos_REP: Complementos de Recepcion de Pagos 1.0 y 2.0 (DoctoRelacionado, parcialidades y saldos).
+5. Alertas_69B_EFOS: Coincidencias clasificadas en Critico (Definitivo), Alto (Presunto) e Informativo (Desvirtuado, Sentencia Favorable o Receptor), con fecha DOF, oficio y Subtotal/IVA en riesgo.
+
+## Papel de Trabajo 69-B e Indice SAT Actualizable
+
+- Genera un Papel de Trabajo imprimible a PDF con fecha local de auditoria, fecha exacta del listado SAT cargado, desglose por TipoDeComprobante y detalle de alertas.
+- Incluye el listado oficial integrado (14,054 RFCs unicos) y permite arrastrar cualquier archivo Listado_Completo_69-B.csv mas reciente del SAT (UTF-8 o Windows-1252) sin suscripcion.
+
+## Ediciones y Contacto
+
+- Demo Gratuita: hasta 25 XMLs por lote en https://tlonaiagent-maker.github.io/cfdi-69b-local/ con 5 XMLs sinteticos de prueba listos en 1 clic.
+- Edicion Pro Offline: XMLs y RFCs ilimitados (archivo .html autonomo + CLI) por MXN 349 pago unico (IVA incluido). Para solicitar el enlace de pago escribe a tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
+- Aviso legal: Herramienta auxiliar informativa; valide los oficios vigentes directamente en el portal del SAT y con su contador.

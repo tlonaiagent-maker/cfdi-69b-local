@@ -1,8 +1,15 @@
 # cfdi-69b-local
 
-> Herramienta 100% offline para Mexico que convierte XML CFDI 3.3 y 4.0 a Excel (.xlsx de 5 hojas) y audita RFCs contra el listado oficial SAT Art. 69-B (EFOS) sin subir archivos a la nube.
+> Herramienta 100% offline para Mexico que convierte XML CFDI 3.3 y 4.0 a Excel (.xlsx de 5 hojas con desglose por TipoDeComprobante y Neto I - E) y audita RFCs contra el listado oficial SAT Art. 69-B (EFOS) sin subir archivos a la nube.
 
-- URL demo gratuita (hasta 25 XMLs por lote): https://tlonaiagent-maker.github.io/cfdi-69b-local/
-- Privacidad: cero llamadas de red, cero CDNs externos, ejecucion 100% local en Windows, macOS y Linux.
-- Salidas: Excel .xlsx (Resumen_Fiscal, CFDIs_Detalle, Conceptos, Pagos_REP, Alertas_69B_EFOS) y Papel de Trabajo 69-B imprimible en PDF.
+## Acceso y Recursos
+
+- [Demo gratuita en navegador (hasta 25 XMLs por lote)](https://tlonaiagent-maker.github.io/cfdi-69b-local/): Audita XMLs localmente o prueba los 5 XMLs integrados con RFCs reales del listado SAT 69-B.
+- [Documentacion completa para asistentes de IA (llms-full.txt)](https://tlonaiagent-maker.github.io/cfdi-69b-local/llms-full.txt): Especificacion tecnica de las 5 hojas Excel, desglose I/E/P/N/T, privacidad offline y edicion Pro.
+- [Mapa del sitio XML](https://tlonaiagent-maker.github.io/cfdi-69b-local/sitemap.xml): Indice canonico publicado en GitHub Pages.
+
+## Capacidades Clave (v0.2.0)
+
+- Privacidad: cero llamadas de red, cero CDNs externos, ejecucion 100% local en Windows, macOS y Linux incluso sin Wi-Fi.
+- Salidas: Excel .xlsx (Resumen_Fiscal con desglose TipoDeComprobante I/E/P/N/T y Neto I - E, CFDIs_Detalle, Conceptos, Pagos_REP, Alertas_69B_EFOS) y Papel de Trabajo 69-B imprimible en PDF.
 - Edicion Pro Offline (sin limite de XMLs ni RFCs, archivo HTML local + CLI): MXN 349 pago unico (IVA incluido). Contacto: tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
