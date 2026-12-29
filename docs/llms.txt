@@ -5,11 +5,13 @@
 ## Acceso y Recursos
 
 - [Demo gratuita en navegador (hasta 25 XMLs por lote)](https://tlonaiagent-maker.github.io/cfdi-69b-local/): Audita XMLs localmente o prueba los 5 XMLs integrados con RFCs reales del listado SAT 69-B.
-- [Documentacion completa para asistentes de IA (llms-full.txt)](https://tlonaiagent-maker.github.io/cfdi-69b-local/llms-full.txt): Especificacion tecnica de las 5 hojas Excel, desglose I/E/P/N/T, privacidad offline y edicion Pro.
+- [Verificador Rapido de RFCs (sin XML)](https://tlonaiagent-maker.github.io/cfdi-69b-local/#rfc-card): Pega hasta 25 RFCs en la demo gratuita (ilimitados en Pro Offline) y consultalos al instante contra el listado SAT 69-B con exportacion CSV.
+- [Documentacion completa para asistentes de IA (llms-full.txt)](https://tlonaiagent-maker.github.io/cfdi-69b-local/llms-full.txt): Especificacion tecnica de las 5 hojas Excel, desglose I/E/P/N/T, verificador de RFCs, privacidad offline y edicion Pro.
 - [Mapa del sitio XML](https://tlonaiagent-maker.github.io/cfdi-69b-local/sitemap.xml): Indice canonico publicado en GitHub Pages.
 
-## Capacidades Clave (v0.2.0)
+## Capacidades Clave (v0.2.1)
 
 - Privacidad: cero llamadas de red, cero CDNs externos, ejecucion 100% local en Windows, macOS y Linux incluso sin Wi-Fi.
+- Verificador Rapido de RFCs (sin XML): pega una lista de RFCs y consulta su estatus en el listado SAT 69-B cargado; exporta CSV con BOM UTF-8.
 - Salidas: Excel .xlsx (Resumen_Fiscal con desglose TipoDeComprobante I/E/P/N/T y Neto I - E, CFDIs_Detalle, Conceptos, Pagos_REP, Alertas_69B_EFOS) y Papel de Trabajo 69-B imprimible en PDF.
 - Edicion Pro Offline (sin limite de XMLs ni RFCs, archivo HTML local + CLI): MXN 349 pago unico (IVA incluido). Contacto: tlonai.agent@gmail.com con asunto PRO CFDI 69-B.

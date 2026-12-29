@@ -1,4 +1,4 @@
-# cfdi-69b-local v0.2.0 (Documentacion Completa)
+# cfdi-69b-local v0.2.1 (Documentacion Completa)
 
 > Herramienta 100% offline para contadores, despachos y PyMEs en Mexico. Convierte XML CFDI 3.3 y 4.0 (incluyendo lotes .zip del portal del SAT) a un libro Excel (.xlsx) de 5 hojas y audita RFCs contra el Listado Completo SAT Art. 69-B (EFOS) sin subir facturas a servidores externos.
 
@@ -28,8 +28,15 @@
 - Genera un Papel de Trabajo imprimible a PDF con fecha local de auditoria, fecha exacta del listado SAT cargado, desglose por TipoDeComprobante y detalle de alertas.
 - Incluye el listado oficial integrado (14,054 RFCs unicos) y permite arrastrar cualquier archivo Listado_Completo_69-B.csv mas reciente del SAT (UTF-8 o Windows-1252) sin suscripcion.
 
+## Verificador Rapido de RFCs (sin XML)
+
+- Pega una lista de RFCs separados por coma, punto y coma, espacio o salto de linea y consultalos al instante contra el listado SAT 69-B cargado (incluye CSV propio).
+- Deduplica RFCs validos de 12 o 13 caracteres, muestra estatus Definitivo, Presunto, Desvirtuado, Sentencia Favorable o No listado y exporta CSV con BOM UTF-8.
+- Demo Gratuita: hasta 25 RFCs por consulta con boton de 1 clic para cargar 5 RFCs de prueba (3 del listado y 2 limpios). Pro Offline: RFCs ilimitados.
+- CLI: node bin/cfdi-69b-local.js --check-rfcs <archivo.txt> [--sat-csv <archivo.csv>] [--json] procesa RFCs sin limite.
+
 ## Ediciones y Contacto
 
-- Demo Gratuita: hasta 25 XMLs por lote en https://tlonaiagent-maker.github.io/cfdi-69b-local/ con 5 XMLs sinteticos de prueba listos en 1 clic.
+- Demo Gratuita: hasta 25 XMLs por lote y hasta 25 RFCs por consulta en https://tlonaiagent-maker.github.io/cfdi-69b-local/ con 5 XMLs sinteticos de prueba listos en 1 clic.
 - Edicion Pro Offline: XMLs y RFCs ilimitados (archivo .html autonomo + CLI) por MXN 349 pago unico (IVA incluido). Para solicitar el enlace de pago escribe a tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
 - Aviso legal: Herramienta auxiliar informativa; valide los oficios vigentes directamente en el portal del SAT y con su contador.
