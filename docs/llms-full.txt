@@ -38,5 +38,5 @@
 ## Ediciones y Contacto
 
 - Demo Gratuita: hasta 25 XMLs por lote y hasta 25 RFCs por consulta en https://tlonaiagent-maker.github.io/cfdi-69b-local/ con 5 XMLs sinteticos de prueba listos en 1 clic.
-- Edicion Pro Offline: XMLs y RFCs ilimitados (archivo .html autonomo + CLI) por MXN 349 pago unico (IVA incluido). Para solicitar el enlace de pago escribe a tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
+- Edicion Pro Offline: XMLs y RFCs ilimitados (archivo .html autonomo + CLI) por MXN 349 pago unico (IVA incluido). Compra directa en Gumroad (tarjeta o PayPal, descarga inmediata): https://tlonai.gumroad.com/l/cfdi-69b-local-pro . Para dudas o factura escribe a tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
 - Aviso legal: Herramienta auxiliar informativa; valide los oficios vigentes directamente en el portal del SAT y con su contador.

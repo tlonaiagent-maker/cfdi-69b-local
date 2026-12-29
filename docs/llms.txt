@@ -14,4 +14,4 @@
 - Privacidad: cero llamadas de red, cero CDNs externos, ejecucion 100% local en Windows, macOS y Linux incluso sin Wi-Fi.
 - Verificador Rapido de RFCs (sin XML): pega una lista de RFCs y consulta su estatus en el listado SAT 69-B cargado; exporta CSV con BOM UTF-8.
 - Salidas: Excel .xlsx (Resumen_Fiscal con desglose TipoDeComprobante I/E/P/N/T y Neto I - E, CFDIs_Detalle, Conceptos, Pagos_REP, Alertas_69B_EFOS) y Papel de Trabajo 69-B imprimible en PDF.
-- Edicion Pro Offline (sin limite de XMLs ni RFCs, archivo HTML local + CLI): MXN 349 pago unico (IVA incluido). Contacto: tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
+- Edicion Pro Offline (sin limite de XMLs ni RFCs, archivo HTML local + CLI): MXN 349 pago unico (IVA incluido). Compra directa en Gumroad: https://tlonai.gumroad.com/l/cfdi-69b-local-pro (tarjeta o PayPal, descarga inmediata). Contacto: tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
