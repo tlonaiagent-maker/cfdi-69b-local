@@ -51,7 +51,8 @@ El indice integrado (`data/sat_69b_index.json`, **1.43 MB**) fue generado el **2
 ## Ediciones y Precio
 
 - **Demo Gratuita (`docs/index.html`):** Audita hasta **25 XMLs por lote** y hasta **25 RFCs por consulta** en tu navegador (`https://tlonaiagent-maker.github.io/cfdi-69b-local/`), incluye boton de 1 clic para cargar 5 XMLs sinteticos de prueba (con RFCs reales del listado 69-B) y 5 RFCs de prueba (3 del listado y 2 limpios), descarga de Excel `.xlsx` de 5 hojas, CSV de RFCs con BOM UTF-8 y Papel de Trabajo 69-B.
-- **Pro Offline (archivo HTML autonomo + CLI):** XMLs y RFCs ilimitados, archivo `.html` autonomo para Windows/macOS/Linux + CLI sin suscripciones anuales: **MXN 349 pago unico (IVA incluido)**. Escribe a `tlonai.agent@gmail.com` con asunto `PRO CFDI 69-B` para recibir el enlace de pago.
+- **Pro Offline (archivo HTML autonomo + CLI):** XMLs y RFCs ilimitados, archivo `.html` autonomo para Windows/macOS/Linux + CLI sin suscripciones anuales: **MXN 349 pago unico (IVA incluido)**. Escribe a `tlonai.agent@gmail.com` con asunto `PRO CFDI 69-B` para dudas o factura.
+- **Compra directa en Gumroad (pago unico con tarjeta o PayPal, descarga inmediata):** `https://tlonai.gumroad.com/l/cfdi-69b-local-pro` (MXN 349).
 
 ---
 
