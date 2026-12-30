@@ -51,14 +51,19 @@ El indice integrado (`data/sat_69b_index.json`, **1.43 MB**) fue generado el **2
 ## Ediciones y Precio
 
 - **Demo Gratuita (`docs/index.html`):** Audita hasta **25 XMLs por lote** y hasta **25 RFCs por consulta** en tu navegador (`https://tlonaiagent-maker.github.io/cfdi-69b-local/`), incluye boton de 1 clic para cargar 5 XMLs sinteticos de prueba (con RFCs reales del listado 69-B) y 5 RFCs de prueba (3 del listado y 2 limpios), descarga de Excel `.xlsx` de 5 hojas, CSV de RFCs con BOM UTF-8 y Papel de Trabajo 69-B.
-- **Pro Offline (archivo HTML autonomo + CLI):** XMLs y RFCs ilimitados, archivo `.html` autonomo para Windows/macOS/Linux + CLI sin suscripciones anuales: **MXN 349 pago unico (IVA incluido)**. Escribe a `tlonai.agent@gmail.com` con asunto `PRO CFDI 69-B` para dudas o factura.
+- **Pro Offline (archivo HTML autonomo + CLI):** XMLs y RFCs ilimitados, archivo `.html` autonomo para Windows/macOS/Linux + CLI sin suscripciones anuales: **MXN 349 pago unico (IVA incluido)**. Escribe a `tlonai.agent@gmail.com` con asunto `PRO CFDI 69-B` para dudas o soporte.
 - **Compra directa en Gumroad (pago unico con tarjeta o PayPal, descarga inmediata):** `https://tlonai.gumroad.com/l/cfdi-69b-local-pro` (MXN 349).
+
+### Paginas publicas Cierre Anual 2026
+
+- **Buscador Lista Negra SAT 69-B (EFOS) por RFC gratis offline:** `https://tlonaiagent-maker.github.io/cfdi-69b-local/buscador-69b.html`
+- **Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx) gratis offline:** `https://tlonaiagent-maker.github.io/cfdi-69b-local/xml-cfdi-a-excel.html`
 
 ---
 
 ## Comandos Exactos
 
-### 1. Ejecutar pruebas offline automatizadas (56 pruebas, 0 red externa)
+### 1. Ejecutar pruebas offline automatizadas (78 pruebas, 0 red externa)
 
 ```bash
 nice -n 15 node --test wiki/pitches/team-agy/cfdi-69b-local/tests/*.test.js
@@ -111,9 +116,9 @@ node wiki/pitches/team-agy/cfdi-69b-local/scripts/fulfill-pro-order.js --dry-run
 |---|---|---|
 | Verificador Rapido de RFCs (sin XML) | **PASS** | `auditRfcList` + `rfcsToCsv` con tope 25 RFCs en demo gratuita, RFCs ilimitados en Pro, CSV con BOM UTF-8, `--check-rfcs` CLI sin limite |
 | Desglose `TipoDeComprobante` + `Neto (I - E)` | **PASS** | `byTipo` (`I`/`E`/`P`/`N`/`T`/`OTRO`) y `netoIngresosMenosEgresos` verificados al centavo en `auditor.js`, `.xlsx` (Python `ElementTree`), Papel de Trabajo y HTML5 |
-| Auditoria localhost `geo-seo-audit` sobre `docs/` | **PASS** | **100/100 Overall** (`100` GEO, `100` SEO, `0` issues), `<title>` 49 chars, `<meta description>` 150 chars, `og-card.png` `1200x630`, favicon SVG en linea |
+| Auditoria localhost `geo-seo-audit` sobre `docs/` | **PASS** | **100/100 Overall** en las 3 paginas (`index.html`, `buscador-69b.html`, `xml-cfdi-a-excel.html`): `100` GEO, `100` SEO, `0` issues, `og-card.png` `1200x630`, favicon SVG en linea |
 | Hub de origen `studio-site/` + dogfood combinado | **PASS** | 7 archivos publicos exactos, 0 em-dashes, 0 terminos vetados, tarjeta `1200x630`; `geo-seo-audit` **100/100** en `/` y `/cfdi-69b-local/` bajo el mismo origen localhost |
-| Pruebas automatizadas (`node --test`) | **PASS** | **56 / 56 PASS**, 0 llamadas externas, `git status` limpio tras ejecucion |
+| Pruebas automatizadas (`node --test`) | **PASS** | **78 / 78 PASS**, 0 llamadas externas, `git status` limpio tras ejecucion |
 | Verificadores de outreach (`verify_despachos_batch.js` + `verify_despachos_sendlog.js`) | **PASS** | Batch 1 (24) + Batch 2 (17) = **41 READY** intactos, hashes 41/41, 0 traslapes, tope combinado `<= 10/dia UTC` validado contra `fix-pack/raw/send_log.jsonl` |
 | Economia Pro MX (`fulfill-pro-order.js --dry-run`) | **PASS** | Precio publico: MXN 349.00 pago unico (IVA incluido) por correo electronico |
 
