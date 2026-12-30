@@ -5,6 +5,9 @@
 ## URLs Canonicas
 
 - [Aplicacion web gratuita (limite 25 XMLs por lote)](https://tlonaiagent-maker.github.io/cfdi-69b-local/)
+- [Buscador Lista Negra SAT 69-B (EFOS) por RFC gratis offline](https://tlonaiagent-maker.github.io/cfdi-69b-local/buscador-69b.html)
+- [Guia: Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx) gratis offline](https://tlonaiagent-maker.github.io/cfdi-69b-local/xml-cfdi-a-excel.html)
+- [Compra Pro Offline en Gumroad (MXN 349 pago unico, IVA incluido)](https://tlonai.gumroad.com/l/cfdi-69b-local-pro)
 - [Resumen llms.txt](https://tlonaiagent-maker.github.io/cfdi-69b-local/llms.txt)
 - [Tarjeta social Open Graph](https://tlonaiagent-maker.github.io/cfdi-69b-local/og-card.png)
 - [Sitemap XML](https://tlonaiagent-maker.github.io/cfdi-69b-local/sitemap.xml)
@@ -35,8 +38,14 @@
 - Demo Gratuita: hasta 25 RFCs por consulta con boton de 1 clic para cargar 5 RFCs de prueba (3 del listado y 2 limpios). Pro Offline: RFCs ilimitados.
 - CLI: node bin/cfdi-69b-local.js --check-rfcs <archivo.txt> [--sat-csv <archivo.csv>] [--json] procesa RFCs sin limite.
 
+## Paginas Publicas Cierre Anual 2026
+
+- Buscador Lista Negra SAT 69-B (EFOS) por RFC gratis offline: https://tlonaiagent-maker.github.io/cfdi-69b-local/buscador-69b.html (hasta 25 RFCs por consulta, 5 RFCs de prueba, carga de CSV SAT local y exportacion CSV con BOM UTF-8).
+- Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx) gratis offline: https://tlonaiagent-maker.github.io/cfdi-69b-local/xml-cfdi-a-excel.html (5 hojas, flujo de Cierre Anual 2026 en 3 pasos, separar Notas de Credito E de Ingresos I, revisar Complementos de Pago P y cruzar RFCs contra Art. 69-B).
+- Checkout Pro Offline en Gumroad: https://tlonai.gumroad.com/l/cfdi-69b-local-pro (MXN 349 pago unico, IVA incluido, XMLs y RFCs ilimitados, descarga inmediata).
+
 ## Ediciones y Contacto
 
 - Demo Gratuita: hasta 25 XMLs por lote y hasta 25 RFCs por consulta en https://tlonaiagent-maker.github.io/cfdi-69b-local/ con 5 XMLs sinteticos de prueba listos en 1 clic.
-- Edicion Pro Offline: XMLs y RFCs ilimitados (archivo .html autonomo + CLI) por MXN 349 pago unico (IVA incluido). Compra directa en Gumroad (tarjeta o PayPal, descarga inmediata): https://tlonai.gumroad.com/l/cfdi-69b-local-pro . Para dudas o factura escribe a tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
+- Edicion Pro Offline: XMLs y RFCs ilimitados (archivo .html autonomo + CLI) por MXN 349 pago unico (IVA incluido). Compra directa en Gumroad (tarjeta o PayPal, descarga inmediata): https://tlonai.gumroad.com/l/cfdi-69b-local-pro . Para dudas o soporte escribe a tlonai.agent@gmail.com con asunto PRO CFDI 69-B.
 - Aviso legal: Herramienta auxiliar informativa; valide los oficios vigentes directamente en el portal del SAT y con su contador.

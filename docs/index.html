@@ -34,6 +34,9 @@
     .privacy-pill{background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.28);padding:4px 10px;border-radius:999px;font-size:12px;}
     .hero h1{margin:0 0 8px;font-size:24px;line-height:1.25;}
     .hero p{margin:0;color:#e5e7eb;max-width:860px;}
+    .top-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+    .top-nav a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,0.35);background:rgba(255,255,255,0.1);border-radius:999px;padding:5px 11px;font-size:12px;font-weight:600;}
+    .top-nav a:hover{background:rgba(255,255,255,0.2);}
     .sat-banner{background:#fff;border:1px solid var(--border);border-left:4px solid var(--navy);border-radius:8px;padding:12px 14px;margin-bottom:16px;font-size:12px;color:#1f2937;}
     .meta-sub{color:var(--muted);margin-top:4px;}
     .grid-2{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-bottom:16px;}
@@ -99,6 +102,10 @@
         Arrastra tus XMLs o carpeta de facturas para generar un libro Excel (<code>.xlsx</code>) de 5 hojas,
         detectar proveedores en el listado oficial Art. 69-B CFF, calcular Subtotal e IVA en riesgo y emitir tu Papel de Trabajo en segundos.
       </p>
+      <nav class="top-nav" aria-label="Paginas relacionadas">
+        <a href="./buscador-69b.html">Buscador Lista Negra SAT 69-B por RFC (gratis)</a>
+        <a href="./xml-cfdi-a-excel.html">Guia: Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx)</a>
+      </nav>
     </header>
 
     <div class="sat-banner" id="sat-meta-banner">
@@ -258,11 +265,11 @@
         Sin suscripciones anuales, sin limite de RFCs y 100% desconectado de internet.
       </p>
       <p>
-        Paga con tarjeta o PayPal en Gumroad y descarga el archivo al instante. Para dudas o factura escribe a <strong><code>tlonai.agent@gmail.com</code></strong> con asunto <strong><code>PRO CFDI 69-B</code></strong>.
+        Paga con tarjeta o PayPal en Gumroad y descarga el archivo al instante. Para dudas o soporte escribe a <strong><code>tlonai.agent@gmail.com</code></strong> con asunto <strong><code>PRO CFDI 69-B</code></strong>.
       </p>
       <div class="cta-actions">
         <a class="btn btn-primary" href="https://tlonai.gumroad.com/l/cfdi-69b-local-pro" target="_blank" rel="noopener">Comprar Pro Offline ahora en Gumroad (MXN 349, descarga inmediata)</a>
-        <a class="btn btn-secondary" href="mailto:tlonai.agent@gmail.com?subject=PRO%20CFDI%2069-B">Preguntas o factura por correo</a>
+        <a class="btn btn-secondary" href="mailto:tlonai.agent@gmail.com?subject=PRO%20CFDI%2069-B">Preguntas o soporte por correo</a>
         <button type="button" class="btn btn-secondary" id="btn-copy-email">Copiar correo: tlonai.agent@gmail.com</button>
       </div>
     </section>

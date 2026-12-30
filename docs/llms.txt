@@ -5,8 +5,11 @@
 ## Acceso y Recursos
 
 - [Demo gratuita en navegador (hasta 25 XMLs por lote)](https://tlonaiagent-maker.github.io/cfdi-69b-local/): Audita XMLs localmente o prueba los 5 XMLs integrados con RFCs reales del listado SAT 69-B.
+- [Buscador Lista Negra SAT 69-B (EFOS) por RFC gratis offline](https://tlonaiagent-maker.github.io/cfdi-69b-local/buscador-69b.html): Consulta hasta 25 RFCs al instante, carga 5 RFCs de prueba, carga tu CSV del SAT y exporta CSV con BOM UTF-8.
+- [Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx) gratis offline](https://tlonaiagent-maker.github.io/cfdi-69b-local/xml-cfdi-a-excel.html): Guia de 5 hojas, flujo de Cierre Anual 2026 en 3 pasos y descubrimiento de alertas 69-B sin subir archivos.
 - [Verificador Rapido de RFCs (sin XML)](https://tlonaiagent-maker.github.io/cfdi-69b-local/#rfc-card): Pega hasta 25 RFCs en la demo gratuita (ilimitados en Pro Offline) y consultalos al instante contra el listado SAT 69-B con exportacion CSV.
 - [Documentacion completa para asistentes de IA (llms-full.txt)](https://tlonaiagent-maker.github.io/cfdi-69b-local/llms-full.txt): Especificacion tecnica de las 5 hojas Excel, desglose I/E/P/N/T, verificador de RFCs, privacidad offline y edicion Pro.
+- [Compra directa Pro Offline en Gumroad (MXN 349 pago unico, IVA incluido)](https://tlonai.gumroad.com/l/cfdi-69b-local-pro): XMLs y RFCs ilimitados, archivo HTML local + CLI, descarga inmediata.
 - [Mapa del sitio XML](https://tlonaiagent-maker.github.io/cfdi-69b-local/sitemap.xml): Indice canonico publicado en GitHub Pages.
 
 ## Capacidades Clave (v0.2.1)
