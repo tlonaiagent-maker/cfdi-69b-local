@@ -7,6 +7,8 @@
 - [Aplicacion web gratuita (limite 25 XMLs por lote)](https://tlonaiagent-maker.github.io/cfdi-69b-local/)
 - [Buscador Lista Negra SAT 69-B (EFOS) por RFC gratis offline](https://tlonaiagent-maker.github.io/cfdi-69b-local/buscador-69b.html)
 - [Guia: Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx) gratis offline](https://tlonaiagent-maker.github.io/cfdi-69b-local/xml-cfdi-a-excel.html)
+- [Guia: Checklist Cierre Anual 2026 y Declaracion Anual 2027 SAT Mexico](https://tlonaiagent-maker.github.io/cfdi-69b-local/cierre-anual-2026-cfdi-69b.html)
+- [Guia: Lista Negra SAT Art. 69-B (EFOS) 2027 - Presunto, Definitivo, Desvirtuado y Sentencia Favorable](https://tlonaiagent-maker.github.io/cfdi-69b-local/lista-negra-sat-69b-efos-guia.html)
 - [Compra Pro Offline en Gumroad (MXN 349 pago unico, IVA incluido)](https://tlonai.gumroad.com/l/cfdi-69b-local-pro)
 - [Resumen llms.txt](https://tlonaiagent-maker.github.io/cfdi-69b-local/llms.txt)
 - [Tarjeta social Open Graph](https://tlonaiagent-maker.github.io/cfdi-69b-local/og-card.png)
@@ -42,7 +44,9 @@
 
 - Buscador Lista Negra SAT 69-B (EFOS) por RFC gratis offline: https://tlonaiagent-maker.github.io/cfdi-69b-local/buscador-69b.html (hasta 25 RFCs por consulta, 5 RFCs de prueba, carga de CSV SAT local y exportacion CSV con BOM UTF-8).
 - Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx) gratis offline: https://tlonaiagent-maker.github.io/cfdi-69b-local/xml-cfdi-a-excel.html (5 hojas, flujo de Cierre Anual 2026 en 3 pasos, separar Notas de Credito E de Ingresos I, revisar Complementos de Pago P y cruzar RFCs contra Art. 69-B).
-- Checkout Pro Offline en Gumroad: https://tlonai.gumroad.com/l/cfdi-69b-local-pro (MXN 349 pago unico, IVA incluido, XMLs y RFCs ilimitados, descarga inmediata).
+- Checklist Cierre Anual 2026 y Declaracion Anual 2027 SAT Mexico: https://tlonaiagent-maker.github.io/cfdi-69b-local/cierre-anual-2026-cfdi-69b.html (5 pasos: descargar XML del SAT, convertir a Excel de 5 hojas sin subir a la nube, cruzar RFC emisor contra Listado Completo 69-B, revisar Notas de Credito Tipo E y Complementos de Pago, archivar Papel de Trabajo 69-B; incluye aviso de fechas del listado y carga opcional de CSV actualizado).
+- Lista Negra SAT Art. 69-B (EFOS) 2027 - Presunto, Definitivo, Desvirtuado y Sentencia Favorable: https://tlonaiagent-maker.github.io/cfdi-69b-local/lista-negra-sat-69b-efos-guia.html (explica los 4 estatus oficiales, por que revisar proveedor por proveedor en el portal no escala y enlaza al buscador gratis de 14,054 RFCs y a la demo de 25 XMLs).
+- Checkout Pro Offline en Gumroad: https://tlonai.gumroad.com/l/cfdi-69b-local-pro (MXN 349 pago unico, IVA incluido, XMLs y RFCs ilimitados, descarga inmediata; no incluye factura fiscal ni CFDI por ahora).
 
 ## Ediciones y Contacto
 
